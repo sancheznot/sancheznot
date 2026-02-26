@@ -28,10 +28,10 @@
 
 ### 📊 GitHub Stats
 
-<img src="./profile/stats.svg" alt="GitHub Stats" width="400"/>
-<img src="./profile/top-langs.svg" alt="Top Languages" width="350"/>
-
 <img src="https://streak-stats.demolab.com/?user=sancheznot&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="500"/>
+
+![Followers](https://img.shields.io/github/followers/sancheznot?style=flat-square&label=Followers)
+![Stars](https://img.shields.io/github/stars/sancheznot?style=flat-square&label=Stars)
 
 ---
 
@@ -56,8 +56,10 @@
 #### 🎮 Games & Interactive
 | Project | Description |
 |---------|-------------|
+| [**NexusWorld3D**](https://github.com/sancheznot/NexusWorld3D) | Framework for 3D/2D multiplayer worlds — Next.js, Three.js, Colyseus (up to 50 players) |
 | [**Kingdom Game**](https://github.com/sancheznot/kingdom_game) | Strategy game with resource management, combat & 3D environment |
-| [**duo-duo**](https://github.com/sancheznot/duo-duo) | NexusWorld3D — Framework for 3D/2D multiplayer worlds (Three.js + Colyseus) |
+| [**Kingdom Client**](https://github.com/sancheznot/kingdom_client) | Client for Kingdom Game |
+| [**Kingdom Socket**](https://github.com/sancheznot/kingdom_socket) | Socket server for Kingdom Game |
 | [**MiniJuego**](https://github.com/sancheznot/MiniJuego) | Mini game collection |
 | [**Puzzle**](https://github.com/sancheznot/puzzle) | Puzzle game |
 | [**Ahorcado**](https://github.com/sancheznot/Ahorcado) | Hangman game |
@@ -86,6 +88,8 @@
 #### 📱 Other Projects
 | Project | Description |
 |---------|-------------|
+| [**SocialNetwork2023**](https://github.com/sancheznot/SocialNetwork2023) | Photo gallery / social network with Next.js, MongoDB, Google Auth, Capacitor |
+| [**ReactBlog**](https://github.com/sancheznot/ReactBlog) | Blog with React — frontend + backend |
 | [**TwinningKeys**](https://github.com/sancheznot/twinningkeys) | Key management application |
 | [**Whats-up**](https://github.com/sancheznot/Whats-up) | Communication/messaging app |
 | [**Survey**](https://github.com/sancheznot/survey) | Survey & feedback application |
