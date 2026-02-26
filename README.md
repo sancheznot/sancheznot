@@ -1,8 +1,10 @@
 <div align="center">
 
-# 👋 Hola, soy Sánchez
+# 👋 Hola, soy Ricarod Sánchez
 
 ### Full Stack Developer | Web & AI Enthusiast
+
+*Self-taught developer with a passion for tech since childhood. From Game Maker to modern full-stack - I've been building things for over two decades. Based in Seattle, WA. Co-founder of [TypeTwo Agency](https://typetwoagency.com) and [Brandhood](https://brandhood.net). Passionate about astronomy, robotics, and game dev as hobbies.*
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-www.sancheznot.com-2ea043?style=for-the-badge)](https://www.sancheznot.com/)
 [![Twitter](https://img.shields.io/badge/Twitter-@sancheznotdev-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/sancheznotdev)
@@ -18,6 +20,7 @@
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=three.js&logoColor=white)
 
@@ -39,16 +42,14 @@
 #### 🤖 AI & Intelligent Systems
 | Project | Description |
 |---------|-------------|
-| [**Smart CMS AI**](https://github.com/sancheznot/typetwo-app) | Intelligent CMS with AI-powered development, automated UI generation, and multilingual chat assistant |
-| [**AI Web Generation**](https://github.com/sancheznot/AI-app-webGeneration) | Next.js auth template with Google OAuth, 2FA, MongoDB — production-ready authentication |
-| [**Railway Blog IA API**](https://github.com/sancheznot/railway-blog-ia-api-brandhood) | AI-powered blog API with brand management |
+| [**Brandhood**](https://brandhood.net) | AI platform with 2 assistants: WhatsApp message responder + social media manager (IG, FB, TikTok). Manages appointments, payments & business operations |
 | [**RunPod Serverless**](https://github.com/sancheznot/RunPodServerless) | Serverless AI inference integration |
 | [**AIwear Studio**](https://github.com/sancheznot/AIwear-Studio) | Supabase + Next.js template for AI-powered applications |
 
 #### 🛒 E-Commerce & Web Apps
 | Project | Description |
 |---------|-------------|
-| [**Doris E-Commerce**](https://github.com/sancheznot/doris-E-Commerce) | Full e-commerce platform |
+| [**E-Commerce**](https://github.com/sancheznot/doris-E-Commerce) | Full e-commerce platform |
 | [**E-Commerce Software**](https://github.com/sancheznot/E-commerce-software) | E-commerce solution with modern stack |
 | [**Hotel Humboldt**](https://github.com/sancheznot/hotel-humbolt) | Hotel management & booking system |
 
@@ -67,9 +68,7 @@
 |---------|-------------|
 | [**Supabase Template**](https://github.com/sancheznot/supabase-template) | Next.js 14 + Supabase starter with auth, RBAC & real-time |
 | [**Next.js Scaler**](https://github.com/sancheznot/next-app-scaler) | Scalable Next.js application template |
-| [**NextJs Portfolio**](https://github.com/sancheznot/NextJsPortfolio) | Portfolio template with Next.js |
 | [**SocketNotes**](https://github.com/sancheznot/SocketNotes) | Real-time notes app with Node.js, Express, MongoDB & Socket.io |
-| [**ENVS**](https://github.com/sancheznot/ENVS) | Environment variables management |
 
 #### 🎮 FiveM & Gaming Servers
 | Project | Description |
@@ -93,6 +92,17 @@
 | [**JsPractices**](https://github.com/sancheznot/JsPractices) | JavaScript practices & examples |
 | [**AR Test**](https://github.com/sancheznot/AR-TEST) | Augmented reality experiments |
 
+#### 🏢 Client Work | Apps para terceros
+*Desarrollado con [TypeTwo Agency](https://github.com/typetwoagency)*
+
+| Project | Description |
+|---------|-------------|
+| [**LegalizApp**](https://github.com/typetwoagency/rodo-abogado) | Sistema de gestión para bufete de abogados: citas, documentos privados, facturación, videos legales |
+| [**Kadia Pilates**](https://github.com/kadiapilates/kadia-pilate-app) | Pilates studio app en producción — reservas, pagos, análisis wellness con IA (Gemini) |
+| [**Impeler México**](https://github.com/typetwoagency/impeler) | Sitio web para ONG — empoderamiento de mujeres emprendedoras en Guadalajara |
+| [**Jose Page**](https://github.com/typetwoagency/jose-page) | Landing page / portfolio |
+| [**Tree Service Template**](https://github.com/typetwoagency/service_tree_template_1) | Plantilla para servicios de jardinería/árboles |
+
 ---
 
 <div align="center">
@@ -102,7 +112,7 @@
 **Open to collaborations, freelance work, and new opportunities.**
 
 [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-www.sancheznot.com-2ea043?style=for-the-badge)](https://www.sancheznot.com/)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@sancheznot.com)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sancheznotdev@typetwoagency.com)
 
 ---
 
