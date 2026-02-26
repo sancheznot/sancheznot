@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hello, I'm Ricarod Sánchez
+# 👋 Hello, I'm Ricardo Sánchez
 
 ### Full Stack Developer | Web & AI Enthusiast
 
