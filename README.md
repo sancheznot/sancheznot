@@ -51,7 +51,6 @@
 |---------|-------------|
 | [**E-Commerce**](https://github.com/sancheznot/doris-E-Commerce) | Full e-commerce platform |
 | [**E-Commerce Software**](https://github.com/sancheznot/E-commerce-software) | E-commerce solution with modern stack |
-| [**Hotel Humboldt**](https://github.com/sancheznot/hotel-humbolt) | Hotel management & booking system |
 
 #### 🎮 Games & Interactive
 | Project | Description |
@@ -64,6 +63,7 @@
 | [**Puzzle**](https://github.com/sancheznot/puzzle) | Puzzle game |
 | [**Ahorcado**](https://github.com/sancheznot/Ahorcado) | Hangman game |
 | [**Calculator**](https://github.com/sancheznot/calculator) | Calculator application |
+| [**Hotel Humboldt**](https://github.com/sancheznot/hotel-humbolt) | Game project |
 
 #### 🎯 Full Stack & Templates
 | Project | Description |
