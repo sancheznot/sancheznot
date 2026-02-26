@@ -12,3 +12,6 @@ Thumbs.db
 *.local
 .env
 .env.*
+
+# Setup instructions (local only)
+SETUP.md
